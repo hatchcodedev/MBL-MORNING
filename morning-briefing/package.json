@@ -1,0 +1,18 @@
+{
+  "name": "morning-briefing",
+  "version": "1.0.0",
+  "description": "Personalized morning email briefing — music, calendar, tasks, and a songwriter prompt.",
+  "main": "src/generate.js",
+  "scripts": {
+    "start": "node src/generate.js",
+    "setup-token": "node scripts/get-token.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.20.0",
+    "googleapis": "^140.0.0",
+    "nodemailer": "^6.9.0"
+  }
+}
